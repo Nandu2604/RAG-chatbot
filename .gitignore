@@ -1,0 +1,17 @@
+# Python venv
+.venv/
+__pycache__/
+
+# Streamlit cache
+.streamlit/
+
+# HuggingFace cache
+C:/Users/raksh/.cache/huggingface/
+
+# FAISS index & metadata
+faiss.index
+metadata.json
+
+# Other
+*.pyc
+.DS_Store

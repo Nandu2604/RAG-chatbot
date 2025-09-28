@@ -1,0 +1,11 @@
+streamlit
+faiss-cpu
+sentence-transformers
+pdfplumber
+python-pptx
+python-docx
+pandas
+transformers
+torch
+tqdm
+openai            # optional - only if you want to use OpenAI as LLM
